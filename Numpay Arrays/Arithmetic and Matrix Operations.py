@@ -1,0 +1,10 @@
+import numpy as np
+a = np.array([1,3,4])
+b = np.array([5,7,9])
+print("A+B :",a+b)
+print("A-B :",a-b)
+print("A*B :",a*b)
+print("A/B :",a/b)
+print("A**2",a**2)
+print("A+10",a+10)
+print(np.dot(a,b))
